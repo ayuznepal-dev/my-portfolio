@@ -28,16 +28,18 @@ const PROJECTS: Project[] = [
     liveUrl: "https://sachopick.vercel.app",
   },
   {
-    title: "Client Booking Starter",
-    tag: "Coming Next",
+    title: "BookFlow",
+    tag: "Live Production App",
     summary:
-      "A fast, conversion-focused booking site template built for service businesses—ready to customize and launch in days.",
+      "A full-stack client booking and operations SaaS platform with real-time availability, KPI tracking, and status workflows.",
     highlights: [
-      "Pre-wired responsive layout using the warm editorial design system",
-      "Instant brand re-theming by overriding 2 accent tokens",
-      "Built for mobile-first speed and simple lead capture",
+      "Client booking portal (/book/demo) synced with Supabase Postgres and double-booking protection",
+      "Operations dashboard (/dashboard) for managing Pending, Confirmed, and Cancelled workflows",
+      "Responsive interface built with Next.js App Router, TypeScript, and Tailwind CSS v4",
     ],
-    stack: ["Next.js", "Tailwind CSS v4", "Starter Kit"],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS v4", "Supabase"],
+    liveUrl: "https://bookflow-beta-fawn.vercel.app",
+    repoUrl: "https://github.com/ayuznepal-dev/bookflow",
   },
 ];
 
@@ -82,12 +84,14 @@ export default function Home() {
           </div>
 
           <h1 className="mt-6 max-w-2xl text-3xl font-semibold leading-tight tracking-tight md:text-5xl">
-            I design &amp; build fast, secure web apps that turn visitors into customers.
+            I design &amp; build fast, secure web apps that turn visitors into
+            customers.
           </h1>
 
           <p className="mt-5 max-w-xl text-base text-white/70 md:text-lg">
-            Full-stack developer specializing in warm, modern interfaces, clean architecture,
-            and production-ready security with Next.js &amp; Supabase.
+            Full-stack developer specializing in warm, modern interfaces, clean
+            architecture, and production-ready security with Next.js &amp;
+            Supabase.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -209,13 +213,15 @@ export default function Home() {
 
             <div className="space-y-4 text-sm leading-relaxed text-ink-muted md:col-span-8 md:text-base">
               <p>
-                I help founders and service businesses replace slow, generic websites with
-                fast, editorial web apps that feel custom-built and earn trust immediately.
+                I help founders and service businesses replace slow, generic
+                websites with fast, editorial web apps that feel custom-built
+                and earn trust immediately.
               </p>
               <p>
-                Instead of cutting corners, I build with reusable design systems and
-                hardened backends—Next.js, Tailwind CSS v4, and Supabase with strict
-                Row-Level Security—so your site launches fast and stays reliable as you grow.
+                Instead of cutting corners, I build with reusable design systems
+                and hardened backends—Next.js, Tailwind CSS v4, and Supabase
+                with strict Row-Level Security—so your site launches fast and
+                stays reliable as you grow.
               </p>
             </div>
           </div>
@@ -228,11 +234,12 @@ export default function Home() {
               Contact
             </p>
             <h2 className="mt-3 max-w-xl text-2xl font-semibold tracking-tight md:text-4xl">
-              Have a project in mind? Let&apos;s build something that actually converts.
+              Have a project in mind? Let&apos;s build something that actually
+              converts.
             </h2>
             <p className="mt-4 max-w-lg text-sm text-white/70 md:text-base">
-              Send a quick note about what you&apos;re building and your timeline. I reply
-              within 24 hours.
+              Send a quick note about what you&apos;re building and your
+              timeline. I reply within 24 hours.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
