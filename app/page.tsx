@@ -11,7 +11,7 @@ type Project = {
 const CONTACT = {
   email: "you@example.com", // Replace with your real email
   github: "https://github.com/yourusername", // Replace with your GitHub URL
-  linkedin: "https://linkedin.com/in/yourusername", // Replace with your LinkedIn URL
+  linkedin: "https://www.linkedin.com/in/ayuz-nep-3487343b4", // Replace with your LinkedIn URL
 };
 
 const PROJECTS: Project[] = [
