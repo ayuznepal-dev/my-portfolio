@@ -282,6 +282,14 @@ export default function Home() {
                 Email Me →
               </a>
               <a
+                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONTACT.email)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-pill border border-white/20 px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-white/10"
+              >
+                Open in Gmail
+              </a>
+              <a
                 href={CONTACT.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -298,6 +306,11 @@ export default function Home() {
                 GitHub
               </a>
             </div>
+
+            <p className="mt-4 text-xs text-white/60">
+              Prefer to copy?{" "}
+              <span className="select-all text-white/90">{CONTACT.email}</span>
+            </p>
           </div>
         </section>
       </main>
