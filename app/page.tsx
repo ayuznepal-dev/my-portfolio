@@ -7,11 +7,10 @@ type Project = {
   liveUrl?: string;
   repoUrl?: string;
 };
-
 const CONTACT = {
-  email: "you@example.com", // Replace with your real email
-  github: "https://github.com/yourusername", // Replace with your GitHub URL
-  linkedin: "https://www.linkedin.com/in/ayuz-nep-3487343b4", // Replace with your LinkedIn URL
+  email: "ayuznep@gmail.com",
+  github: "https://github.com/ayuznepal-dev",
+  linkedin: "https://www.linkedin.com/in/ayuz-nep-3487343b4",
 };
 
 const PROJECTS: Project[] = [
