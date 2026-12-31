@@ -11,7 +11,7 @@ type Project = {
 const CONTACT = {
   email: "ayuznep@gmail.com",
   github: "https://github.com/ayuznepal-dev",
-  linkedin: "https://www.linkedin.com/in/ayush-nepal-3487343b4",
+  linkedin: "https://www.linkedin.com/in/ayush-nepal-3487343b4/",
   booking: "https://bookflow-beta-fawn.vercel.app/book/demo",
 };
 
