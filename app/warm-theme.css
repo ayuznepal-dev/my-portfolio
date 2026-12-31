@@ -1,0 +1,25 @@
+@theme inline {
+  --color-canvas: #f8f6f1;
+  --color-surface: #ffffff;
+  --color-surface-dark: #1c1613;
+  --color-surface-muted: #efeae1;
+
+  --color-ink: #1c1917;
+  --color-ink-muted: #6b635b;
+  --color-line: #e4ddd3;
+
+  --color-accent: #d95d43;
+  --color-accent-hover: #c04a32;
+
+  --radius-card: 1.25rem;
+  --radius-pill: 9999px;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+}
