@@ -7,10 +7,12 @@ type Project = {
   liveUrl?: string;
   repoUrl?: string;
 };
+
 const CONTACT = {
   email: "ayuznep@gmail.com",
   github: "https://github.com/ayuznepal-dev",
   linkedin: "https://www.linkedin.com/in/ayuz-nep-3487343b4",
+  booking: "https://bookflow-beta-fawn.vercel.app/book/demo",
 };
 
 const PROJECTS: Project[] = [
@@ -78,35 +80,61 @@ export default function Home() {
       <main className="mx-auto max-w-5xl px-6 py-16 md:py-24">
         {/* Signature Dark Espresso Hero Card */}
         <section className="rounded-card bg-surface-dark p-8 text-white shadow-sm md:p-14">
-          <div className="inline-flex items-center gap-2 rounded-pill border border-white/15 bg-white/10 px-3.5 py-1 text-xs font-medium text-white/90">
-            <span className="h-2 w-2 rounded-full bg-accent" />
-            Available for freelance projects
-          </div>
+          <div className="grid items-center gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-8">
+              <div className="inline-flex items-center gap-2 rounded-pill border border-white/15 bg-white/10 px-3.5 py-1 text-xs font-medium text-white/90">
+                <span className="h-2 w-2 rounded-full bg-accent" />
+                Available for freelance &amp; remote roles
+              </div>
 
-          <h1 className="mt-6 max-w-2xl text-3xl font-semibold leading-tight tracking-tight md:text-5xl">
-            I design &amp; build fast, secure web apps that turn visitors into
-            customers.
-          </h1>
+              <h1 className="mt-6 max-w-2xl text-3xl font-semibold leading-tight tracking-tight md:text-5xl">
+                I design &amp; build fast, secure web apps that turn visitors
+                into customers.
+              </h1>
 
-          <p className="mt-5 max-w-xl text-base text-white/70 md:text-lg">
-            Full-stack developer specializing in warm, modern interfaces, clean
-            architecture, and production-ready security with Next.js &amp;
-            Supabase.
-          </p>
+              <p className="mt-5 max-w-xl text-base text-white/70 md:text-lg">
+                Full-stack developer specializing in conversion-focused
+                interfaces, clean architecture, and production-ready security
+                with Next.js &amp; Supabase.
+              </p>
 
-          <div className="mt-8 flex flex-wrap items-center gap-3">
-            <a
-              href="#work"
-              className="rounded-pill bg-accent px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-accent-hover"
-            >
-              View Selected Work
-            </a>
-            <a
-              href="#contact"
-              className="rounded-pill bg-white px-6 py-3 text-sm font-medium text-ink transition-opacity hover:opacity-90"
-            >
-              Book a Quick Call
-            </a>
+              <div className="mt-8 flex flex-wrap items-center gap-3">
+                <a
+                  href="#work"
+                  className="rounded-pill bg-accent px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-accent-hover"
+                >
+                  View Selected Work
+                </a>
+                <a
+                  href={CONTACT.booking}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-pill bg-white px-6 py-3 text-sm font-medium text-ink transition-opacity hover:opacity-90"
+                >
+                  Book a Quick Call
+                </a>
+              </div>
+            </div>
+
+            {/* Right-side proof block */}
+            <div className="grid grid-cols-2 gap-3 lg:col-span-4 lg:grid-cols-1">
+              <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
+                <p className="text-2xl font-semibold tracking-tight text-white">
+                  {PROJECTS.length} Live Apps
+                </p>
+                <p className="mt-1 text-xs text-white/60">
+                  Shipped end-to-end on Vercel &amp; Supabase
+                </p>
+              </div>
+              <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
+                <p className="text-2xl font-semibold tracking-tight text-white">
+                  &lt; 24h
+                </p>
+                <p className="mt-1 text-xs text-white/60">
+                  Typical reply time for new inquiries
+                </p>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -182,7 +210,7 @@ export default function Home() {
                       <span className="text-ink-muted">In progress</span>
                     )}
 
-                    {project.repoUrl && (
+                    {project.repoUrl ? (
                       <a
                         href={project.repoUrl}
                         target="_blank"
@@ -191,6 +219,10 @@ export default function Home() {
                       >
                         GitHub →
                       </a>
+                    ) : (
+                      <span className="text-xs font-normal text-ink-muted/80">
+                        Private repo
+                      </span>
                     )}
                   </div>
                 </div>
